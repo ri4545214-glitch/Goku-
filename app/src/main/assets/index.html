@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset="utf-8"><title>GOKU CODE</title><style>
+*{box-sizing:border-box}body{margin:0;background:#17191f;color:#ddd;font:14px system-ui}header{padding:14px;background:#20232b;display:flex;gap:8px;align-items:center;flex-wrap:wrap}b{color:#4fc1ff;font-size:18px}button{background:#007acc;color:white;border:0;border-radius:6px;padding:9px 12px}input,textarea{background:#11151b;color:#eee;border:1px solid #343b46;border-radius:6px;padding:10px}#name{width:130px}#editor{width:100%;height:55vh;resize:vertical;border:0;border-top:1px solid #303640;border-radius:0;font:14px monospace;line-height:1.5;padding:14px;tab-size:4}#out{white-space:pre-wrap;background:#0d1117;padding:12px;min-height:100px;max-height:22vh;overflow:auto;color:#9cdcfe}footer{padding:8px;color:#8993a3}
+</style></head><body><header><b>GOKU CODE</b><input id="name" value="main.py"><button onclick="Goku.openFile()">Open</button><button onclick="save()">Save As</button><button onclick="run()">▶ Run Python</button><button onclick="install()">pip install</button></header><textarea id="editor" spellcheck="false">print("Hello from GOKU CODE!")
+for i in range(3):
+    print("Android coding", i+1)</textarea><div id="out">Terminal / Output</div><footer>Android workspace • Python runtime • File picker • HTML/JS preview is not yet included in this starter build.</footer><script>
+const $=id=>document.getElementById(id);
+function showOutput(s){$("out").textContent=String(s)}
+function run(){Goku.runPython($("editor").value)}
+function save(){Goku.saveFile($("name").value,$("editor").value)}
+function install(){const p=prompt("Python package name");if(p)Goku.installPackage(p)}
+function receiveFile(n,t){$("name").value=n;$("editor").value=t;showOutput("Opened "+n)}
+$("editor").addEventListener("keydown",e=>{if(e.key==="Tab"){e.preventDefault();const a=e.target,s=a.selectionStart;a.setRangeText("    ",s,a.selectionEnd,"end")}})
+</script></body></html>
