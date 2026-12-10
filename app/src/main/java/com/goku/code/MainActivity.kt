@@ -114,7 +114,7 @@ class MainActivity : AppCompatActivity() {
         fun openFile() {
             runOnUiThread {
                 try {
-                    openFile.launch(arrayOf("text/*", "application/json", "application/javascript", "*/*"))
+                    this@MainActivity.openFile.launch(arrayOf("text/*", "application/json", "application/javascript", "*/*"))
                 } catch (error: Throwable) {
                     showMessage("File picker error: ${error.message}")
                 }
@@ -126,7 +126,7 @@ class MainActivity : AppCompatActivity() {
             pendingText = text
             runOnUiThread {
                 try {
-                    saveFile.launch(name.ifBlank { "code.txt" })
+                    this@MainActivity.saveFile.launch(name.ifBlank { "code.txt" })
                 } catch (error: Throwable) {
                     showMessage("Save dialog error: ${error.message}")
                 }
