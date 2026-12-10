@@ -4,7 +4,7 @@ plugins {
 }
 android {
     namespace 'com.goku.code'
-    compileSdk 35
+    compileSdk 36
     defaultConfig {
         applicationId 'com.goku.code'
         minSdk 24
