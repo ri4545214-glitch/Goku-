@@ -34,14 +34,9 @@ jobs:
           python-version: '3.13'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
         with:
-          tools: false
-          platform-tools: true
-          packages: |
-            platforms;android-35
-            build-tools;35.0.0
-            ndk;27.2.12479018
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0 ndk;27.2.12479018'
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
