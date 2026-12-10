@@ -1,11 +1,16 @@
-<div align="center">
+# GOKU CODE — Android starter
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+This branch contains the GOKU CODE Android starter project.
 
-  <h1>Built with AI Studio</h2>
+## Included
+- Dark editor screen
+- Embedded Python execution through Chaquopy
+- pip package installation entry point
+- Android system file picker to open and export text files
+- GitHub Actions APK build workflow
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Build
+Push to `goku-code-android` or run the workflow manually in Actions. The workflow uploads `GOKU-CODE-debug-apk`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Not implemented yet
+This is not a complete VS Code replacement. It does not yet include offline Monaco, a real multi-file explorer, Java or JavaScript runtimes, step debugging, Python interpreter version switching, or a local on-device LLM inference engine. Those must not be considered available in this build.
